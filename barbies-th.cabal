@@ -12,13 +12,12 @@ maintainer:          fumiexcel@gmail.com
 copyright:           Copyright (c) 2022 Fumiaki Kinoshita
 category:            Data, Generics, Data Structures
 tested-with:
-  GHC ==8.8.4
-   || ==8.10.7
-   || ==9.0.1
-   || ==9.2.2
-   || == 9.4.8
-   || == 9.6.6
-   || == 9.8.2
+  GHC ==8.10.7
+   || ==9.2.8
+   || ==9.4.8
+   || ==9.10.3
+   || ==9.12.4
+   || ==9.14.1
 extra-source-files:
   CHANGELOG.md
   README.md
@@ -35,8 +34,8 @@ library
     Barbies.TH.Config
     Data.Barbie.TH
   other-extensions:    RankNTypes, PolyKinds, DataKinds, KindSignatures, TemplateHaskell, TypeFamilies
-  build-depends:       base >= 4.12 && <4.21
-    , template-haskell >= 2.14 && <2.23
+  build-depends:       base >= 4.12 && <4.23
+    , template-haskell >= 2.14 && <2.25
     , barbies ^>= 2.1
     , split ^>= 0.2
   hs-source-dirs:      src
